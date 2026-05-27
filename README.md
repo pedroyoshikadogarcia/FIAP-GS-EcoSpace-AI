@@ -34,10 +34,10 @@ O sistema opera baseado na seguinte lógica de contingência:
    ```bash
    python main.py
    ```
-   ## Demonstração (YouTube)
+## Demonstração (YouTube)
    Confira o pitch e o sistema em funcionamento no nosso vídeo de apresentação:
 
-   ## Integrantes da Equipe
+## Integrantes da Equipe
    - Pedro Andreassa Zamai RM:569318
    - Pedro Yoshikado Garcia RM: 570449
    - Thiago Maluf Hofmann RM: 569852
