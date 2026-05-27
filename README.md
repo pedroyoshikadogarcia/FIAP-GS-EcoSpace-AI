@@ -24,3 +24,20 @@ O sistema opera baseado na seguinte lógica de contingência:
 1. Clone este repositório:
    ```bash
    git clone https://github.com/pedroyoshikadogarcia/FIAP-GS-EcoSpace-AI
+   ```
+
+2. Instale a biblioteca de estilização do terminal:
+   ```bash
+   pip install colorama
+   ```
+3. Execute o script principal:
+   ```bash
+   python main.py
+   ```
+   ## Demonstração (YouTube)
+   Confira o pitch e o sistema em funcionamento no nosso vídeo de apresentação:
+
+   ## Integrantes da Equipe
+   - Pedro Andreassa Zamai RM:569318
+   - Pedro Yoshikado Garcia RM: 570449
+   - Thiago Maluf Hofmann RM: 569852
